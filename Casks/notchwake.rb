@@ -1,6 +1,6 @@
 cask "notchwake" do
-  version "1.4.12"
-  sha256 "1f2dd0ca0a838bbda6dac16e7edcbe5fe154669c685058f78768bcca1d5e5433"
+  version "1.4.13"
+  sha256 "d5824294b632ada83f96af664239d65d4a79327d9ac5d1057c72b22a5e47ae28"
 
   url "https://notchwake.com/downloads/Notchwake-#{version}.dmg"
   name "Notchwake"

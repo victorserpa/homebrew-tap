@@ -1,6 +1,6 @@
 cask "notchwake" do
-  version "1.4.11"
-  sha256 "1dd80589782b3d8bcf2e6bb5216b339c0ae627f0d25a8da2eba50f13063373a8"
+  version "1.4.12"
+  sha256 "1f2dd0ca0a838bbda6dac16e7edcbe5fe154669c685058f78768bcca1d5e5433"
 
   url "https://notchwake.com/downloads/Notchwake-#{version}.dmg"
   name "Notchwake"
@@ -13,7 +13,7 @@ cask "notchwake" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: ">= :sonoma"
 
   app "Notchwake.app"
 
